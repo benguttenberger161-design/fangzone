@@ -1,0 +1,17 @@
+{
+  "name": "Fangzone",
+  "short_name": "Fangzone",
+  "description": "Manhunt, Verstecken und Fangen in echt – mit Live-Karte und Schiedsrichter.",
+  "lang": "de",
+  "start_url": "/fangzone/",
+  "scope": "/fangzone/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07090D",
+  "theme_color": "#07090D",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
