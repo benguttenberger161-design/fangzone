@@ -623,7 +623,25 @@ var en = {
   "Du hattest zu lange keinen Standort. Das wurde gemeldet.": "You had no location for too long. This was reported.",
   "Deine Position wird den J\xE4gern jetzt gezeigt.": "Your position is now shown to the hunters.",
   "\u23F3 Ping in 1 Minute": "\u23F3 Ping in 1 minute",
-  "Lass Fangzone offen, bis der Ping vorbei ist.": "Keep Fangzone open until the ping is over."
+  "Lass Fangzone offen, bis der Ping vorbei ist.": "Keep Fangzone open until the ping is over.",
+  "Standort ist blockiert": "Location is blocked",
+  "Standort ist am Ger\xE4t aus": "Location is turned off on this device",
+  "\xD6ffne die Einstellungen deines Handys und erlaube Fangzone den Standort.": "Open your phone's settings and allow Fangzone to use your location.",
+  "iPhone-Einstellungen \u2192 \u201EDatenschutz & Sicherheit\u201C \u2192 \u201EOrtungsdienste\u201C: einschalten. Weiter unten \u201ESafari-Websites\u201C \u2192 \u201EBeim Verwenden der App\u201C.": "iPhone Settings \u2192 \u201CPrivacy & Security\u201D \u2192 \u201CLocation Services\u201D: turn on. Further down, \u201CSafari Websites\u201D \u2192 \u201CWhile Using the App\u201D.",
+  "Einstellungen \u2192 \u201EApps\u201C \u2192 \u201ESafari\u201C (bei \xE4lterem iOS direkt \u201ESafari\u201C) \u2192 \u201EStandort\u201C \u2192 \u201EFragen\u201C.": "Settings \u2192 \u201CApps\u201D \u2192 \u201CSafari\u201D (on older iOS just \u201CSafari\u201D) \u2192 \u201CLocation\u201D \u2192 \u201CAsk\u201D.",
+  "Fangzone ganz schlie\xDFen (vom unteren Rand hochwischen und wegschieben) und neu \xF6ffnen.": "Close Fangzone completely (swipe up from the bottom and swipe it away) and open it again.",
+  "Den Link in Safari \xF6ffnen, nicht in einer anderen App. Dann neu laden.": "Open the link in Safari, not inside another app. Then reload.",
+  "Wische von oben herunter und schalte \u201EStandort\u201C ein.": "Swipe down from the top and turn on \u201CLocation\u201D.",
+  "In Chrome links neben der Adresse auf das Symbol tippen \u2192 \u201EBerechtigungen\u201C \u2192 \u201EStandort\u201C \u2192 \u201EZulassen\u201C. Ist Fangzone installiert: Chrome \u2192 \u22EE \u2192 \u201EEinstellungen\u201C \u2192 \u201EWebsite-Einstellungen\u201C \u2192 \u201EStandort\u201C \u2192 {host} \u2192 \u201EZulassen\u201C.": "In Chrome, tap the icon left of the address \u2192 \u201CPermissions\u201D \u2192 \u201CLocation\u201D \u2192 \u201CAllow\u201D. If Fangzone is installed: Chrome \u2192 \u22EE \u2192 \u201CSettings\u201D \u2192 \u201CSite settings\u201D \u2192 \u201CLocation\u201D \u2192 {host} \u2192 \u201CAllow\u201D.",
+  "Fangzone neu \xF6ffnen.": "Open Fangzone again.",
+  "Safari \u2192 \u201EEinstellungen\u201C \u2192 \u201EWebsites\u201C \u2192 \u201EStandort\u201C \u2192 bei {host} \u201EErlauben\u201C.": "Safari \u2192 \u201CSettings\u201D \u2192 \u201CWebsites\u201D \u2192 \u201CLocation\u201D \u2192 set {host} to \u201CAllow\u201D.",
+  "Links in der Adresszeile auf das Symbol klicken und bei \u201EStandort\u201C die Sperre entfernen.": "Click the icon on the left of the address bar and remove the block next to \u201CLocation\u201D.",
+  "Links in der Adresszeile auf das Symbol klicken (Schloss oder Regler) \u2192 \u201EStandort\u201C auf \u201EZulassen\u201C stellen.": "Click the icon on the left of the address bar (lock or sliders) \u2192 set \u201CLocation\u201D to \u201CAllow\u201D.",
+  "Mac: Systemeinstellungen \u2192 \u201EDatenschutz & Sicherheit\u201C \u2192 \u201EOrtungsdienste\u201C: einschalten und deinen Browser anhaken.": "Mac: System Settings \u2192 \u201CPrivacy & Security\u201D \u2192 \u201CLocation Services\u201D: turn on and tick your browser.",
+  "Windows: Einstellungen \u2192 \u201EDatenschutz und Sicherheit\u201C \u2192 \u201EStandort\u201C: \u201EOrtungsdienste\u201C und \u201EDesktop-Apps Zugriff auf Ihren Standort erlauben\u201C einschalten.": "Windows: Settings \u2192 \u201CPrivacy & security\u201D \u2192 \u201CLocation\u201D: turn on \u201CLocation services\u201D and \u201CLet desktop apps access your location\u201D.",
+  "Seite neu laden und noch einmal \u201EErlauben\u201C tippen.": "Reload the page and tap \u201CAllow\u201D again.",
+  "Standort blockiert \u2013 tippen f\xFCr Hilfe": "Location blocked \u2013 tap for help",
+  "Kartentyp": "Map type"
 };
 
 // src/lib/i18n.ts
