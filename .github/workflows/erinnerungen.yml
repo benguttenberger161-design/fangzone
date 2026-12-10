@@ -1,0 +1,50 @@
+# Fangzone: Push-Erinnerungen und Regeln im Hintergrund.
+# Diese Datei gehört auf GitHub nach  .github/workflows/erinnerungen.yml
+name: Fangzone-Erinnerungen
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      test:
+        description: 'Test-Push an alle Handys schicken'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fangzone-erinnerungen
+  cancel-in-progress: false
+
+jobs:
+  erinnerungen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Erinnerungen und Regeln
+        run: node fangzone-runner.mjs
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          REPO: ${{ github.repository }}
+          TEST: ${{ github.event.inputs.test }}
+      - name: Zeitplan aktiv halten
+        # GitHub pausiert Zeitpläne nach 60 Tagen ohne Änderung im Repository.
+        if: github.event_name == 'schedule'
+        run: |
+          last=$(git log -1 --format=%ct)
+          now=$(date +%s)
+          if [ $(( (now - last) / 86400 )) -ge 45 ]; then
+            git config user.name "fangzone-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            date -u > aktiv.txt
+            git add aktiv.txt
+            git commit -m "Zeitplan aktiv halten"
+            git push
+          fi
